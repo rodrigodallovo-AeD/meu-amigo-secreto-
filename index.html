@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Amigo Secreto 🎄</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- TELA INICIAL -->
+  <section id="homeScreen" class="screen home-screen">
+
+    <div class="home-content">
+
+      <div class="home-decoration">✦ ❄ 🎄 ❄ ✦</div>
+
+      <p class="eyebrow">UMA SURPRESA ESPECIAL</p>
+
+      <h1>Meu Amigo<br><span>Secreto</span></h1>
+
+      <p class="home-description">
+        Está na hora de descobrir quem é!
+        Prepare-se para algumas pistas...
+      </p>
+
+      <button class="start-button" id="startButton">
+        COMEÇAR <span>→</span>
+      </button>
+
+      <div class="home-footer">
+        ✧ Uma brincadeira de Natal ✧
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TELA DAS DICAS -->
+  <section id="cluesScreen" class="screen clues-screen hidden">
+
+    <header>
+      ✦ NATAL • AMIZADE • SURPRESAS ✦
+    </header>
+
+    <section class="hero">
+
+      <div class="eyebrow">AS PISTAS COMEÇARAM</div>
+
+      <h1>Será que você<br>vai descobrir?</h1>
+
+      <p>
+        Leia cada dica com atenção<br>
+        e tente descobrir quem é seu amigo secreto!
+      </p>
+
+      <div class="decoration">✧ ❄ ✧</div>
+
+    </section>
+
+    <main>
+
+      <section class="panel">
+
+        <button class="back-button" id="backButton">
+          ← Voltar ao início
+        </button>
+
+        <div class="intro">
+          <h2 class="section-title">🎁 As dicas secretas</h2>
+          <p class="subtitle">
+            Descubra uma pista de cada vez!
+          </p>
+        </div>
+
+        <div class="presentation-control">
+          <button class="tv-button" id="tvButton">
+            📺 Modo apresentação
+          </button>
+        </div>
+
+        <div class="clues-header">
+          <h2 class="section-title">Suas pistas</h2>
+          <span class="counter" id="counter">0 DICAS</span>
+        </div>
+
+        <div class="clue-list" id="clueList"></div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <span>❄ ✦ 🎄 ✦ ❄</span>
+      FEITO COM CARINHO PARA UM NATAL ESPECIAL
+    </footer>
+
+  </section>
+
+</body>
+</html>

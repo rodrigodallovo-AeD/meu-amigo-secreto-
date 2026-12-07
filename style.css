@@ -1,0 +1,441 @@
+
+:root {
+  --red: #a83232;
+  --dark-red: #762222;
+  --green: #174b39;
+  --dark-green: #103528;
+  --cream: #fff9ed;
+  --gold: #d6ad5c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: #26352d;
+  min-height: 100vh;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.screen {
+  min-height: 100vh;
+}
+
+/* TELA INICIAL */
+
+.home-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  color: white;
+
+  background:
+    linear-gradient(
+      rgba(9, 38, 27, .78),
+      rgba(9, 38, 27, .91)
+    ),
+    url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1800&q=85");
+
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+.home-content {
+  width: min(750px, 100%);
+  padding: 40px 20px;
+}
+
+.home-decoration {
+  font-size: 32px;
+  color: var(--gold);
+  letter-spacing: 12px;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #e8c77e;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.home-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1.08;
+  margin: 25px 0;
+}
+
+.home-content h1 span {
+  color: var(--gold);
+}
+
+.home-description {
+  color: #f3e8d2;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.start-button {
+  background: var(--gold);
+  color: var(--dark-green);
+  padding: 18px 35px;
+  border-radius: 50px;
+  font-size: 15px;
+  letter-spacing: 2px;
+  min-width: 210px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .2);
+}
+
+.start-button span {
+  margin-left: 15px;
+  font-size: 20px;
+}
+
+.start-button:hover {
+  background: #f0d18d;
+  transform: translateY(-3px);
+}
+
+.home-footer {
+  margin-top: 55px;
+  color: #e8c77e;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* TELA DAS DICAS */
+
+.clues-screen {
+  background: var(--cream);
+}
+
+header {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  letter-spacing: 3px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.hero {
+  background:
+    linear-gradient(
+      rgba(13, 49, 36, .86),
+      rgba(13, 49, 36, .91)
+    ),
+    url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1800&q=85");
+
+  background-position: center;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  padding: 65px 20px 75px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 8vw, 76px);
+  margin: 20px 0 12px;
+}
+
+.hero p {
+  color: #f3e8d2;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.decoration {
+  color: var(--gold);
+  font-size: 25px;
+  margin-top: 22px;
+  letter-spacing: 12px;
+}
+
+main {
+  width: min(1100px, 92%);
+  margin: -35px auto 60px;
+  position: relative;
+}
+
+.panel {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 12px 35px rgba(40, 48, 35, .10);
+  border: 1px solid #eee3d1;
+}
+
+.back-button {
+  background: #f4ead8;
+  color: var(--green);
+  padding: 11px 17px;
+  border-radius: 9px;
+  margin-bottom: 25px;
+}
+
+.back-button:hover {
+  background: #ead9ba;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #788078;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.presentation-control {
+  margin-bottom: 35px;
+}
+
+.tv-button {
+  background: var(--green);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.tv-button:hover {
+  background: var(--dark-green);
+}
+
+.clues-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.counter {
+  background: #f4ead8;
+  color: var(--dark-green);
+  border-radius: 30px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.clue-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.clue-card {
+  border: 1px solid #e9dfce;
+  border-radius: 17px;
+  padding: 25px;
+  background: #fffdf8;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.clue-card::before {
+  content: "✦";
+  position: absolute;
+  right: 17px;
+  top: 10px;
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.clue-number {
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.clue-emoji {
+  font-size: 43px;
+  margin: 15px 0;
+}
+
+.clue-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.clue-description {
+  color: #667168;
+  font-size: 15px;
+  line-height: 1.7;
+  display: none;
+  white-space: pre-wrap;
+}
+
+.clue-description.visible {
+  display: block;
+  animation: reveal .4s ease;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-button {
+  background: var(--green);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 9px;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.reveal-button:hover {
+  background: var(--dark-green);
+  transform: translateY(-2px);
+}
+
+footer {
+  text-align: center;
+  background: var(--dark-green);
+  color: #e9dfca;
+  padding: 30px 15px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+footer span {
+  display: block;
+  color: var(--gold);
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+/* MODO APRESENTAÇÃO */
+
+body.tv-mode {
+  background: var(--dark-green);
+}
+
+body.tv-mode header,
+body.tv-mode footer,
+body.tv-mode .presentation-control,
+body.tv-mode .back-button {
+  display: none;
+}
+
+body.tv-mode .hero {
+  padding: 35px 20px 40px;
+}
+
+body.tv-mode .hero h1 {
+  font-size: clamp(48px, 7vw, 90px);
+}
+
+body.tv-mode main {
+  width: 96%;
+  margin: 20px auto;
+}
+
+body.tv-mode .panel {
+  background: var(--cream);
+  padding: 35px;
+}
+
+body.tv-mode .clues-header {
+  justify-content: center;
+  flex-direction: column;
+}
+
+body.tv-mode .clues-header .section-title {
+  font-size: 38px;
+}
+
+body.tv-mode .clue-list {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+body.tv-mode .clue-card {
+  padding: 30px;
+}
+
+body.tv-mode .clue-number {
+  font-size: 16px;
+}
+
+body.tv-mode .clue-emoji {
+  font-size: 65px;
+}
+
+body.tv-mode .clue-card h3 {
+  font-size: 30px;
+}
+
+body.tv-mode .clue-description {
+  font-size: 23px;
+  line-height: 1.7;
+}
+
+body.tv-mode .reveal-button {
+  font-size: 17px;
+  padding: 16px;
+}
+
+@media(max-width: 650px) {
+  .clue-list {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 22px 17px;
+  }
+
+  .clues-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  body.tv-mode .clue-list {
+    grid-template-columns: 1fr;
+  }
+
+  body.tv-mode .panel {
+    padding: 20px 14px;
+  }
+}
